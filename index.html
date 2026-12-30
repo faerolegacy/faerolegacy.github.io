@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>@faerolegacy — Архив ретро-эстетики и железа [v2.2]</title>
+  <title>@faerolegacy — Архив ретро-эстетики и железа</title>
   <link rel="icon" href="icon.jpg" />
   <style>
     [data-theme="oldweb"] {
@@ -32,49 +32,54 @@
       --taskbar-display: none;
       --marquee-display: block;
       --title-gloss: none;
+      --start-bg: linear-gradient(180deg, #56b847, #1f7a24);
+      --start-radius: 12px;
     }
 
     [data-theme="win7"] {
-      --bg-fallback: #082342;
-      --win-bg: linear-gradient(180deg, rgba(224, 240, 255, 0.30) 0%, rgba(128, 178, 224, 0.16) 100%);
-      --win-border: 1px solid rgba(255, 255, 255, 0.62);
-      --win-shadow: 0 22px 54px rgba(0, 0, 0, 0.56), inset 0 0 0 1px rgba(255, 255, 255, 0.35);
-      --title-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.36) 0%, rgba(145, 198, 242, 0.12) 55%, rgba(65, 125, 185, 0.18) 100%);
+      --bg-fallback: #0b3c6d;
+      --win-bg: linear-gradient(180deg, rgba(220, 238, 255, 0.34) 0%, rgba(105, 165, 224, 0.16) 100%);
+      --win-border: 1px solid rgba(255, 255, 255, 0.68);
+      --win-shadow: 0 20px 52px rgba(0, 18, 42, 0.58), inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+      --title-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(132, 194, 248, 0.18) 52%, rgba(33, 97, 163, 0.28) 100%);
       --title-text: #ffffff;
-      --text: #eef7ff;
-      --muted: #bdd8f0;
+      --text: #f3f9ff;
+      --muted: #c6e2fa;
       --accent: #7dd3fc;
-      --accent-2: #67e8f9;
-      --panel-bg: rgba(7, 24, 46, 0.58);
-      --panel-border: 1px solid rgba(210, 235, 255, 0.28);
-      --card-bg: rgba(12, 37, 68, 0.62);
-      --card-border: 1px solid rgba(186, 224, 255, 0.26);
-      --btn-bg: linear-gradient(180deg, rgba(240, 249, 255, 0.32) 0%, rgba(30, 96, 156, 0.72) 50%, rgba(16, 62, 110, 0.88) 100%);
-      --btn-text: #f8fcff;
-      --btn-border: 1px solid rgba(215, 238, 255, 0.55);
-      --tab-bg: rgba(255, 255, 255, 0.12);
-      --tab-active: rgba(7, 24, 46, 0.76);
+      --accent-2: #8ef0ff;
+      --panel-bg: rgba(9, 31, 61, 0.62);
+      --panel-border: 1px solid rgba(204, 232, 255, 0.32);
+      --card-bg: rgba(15, 49, 92, 0.64);
+      --card-border: 1px solid rgba(186, 224, 255, 0.28);
+      --btn-bg: linear-gradient(180deg, rgba(240, 249, 255, 0.36) 0%, rgba(35, 108, 179, 0.78) 50%, rgba(15, 63, 118, 0.92) 100%);
+      --btn-text: #ffffff;
+      --btn-border: 1px solid rgba(220, 242, 255, 0.6);
+      --tab-bg: rgba(255, 255, 255, 0.14);
+      --tab-active: rgba(9, 31, 61, 0.82);
       --radius: 7px;
       --font: "Segoe UI", Tahoma, sans-serif;
       --blur: 16px;
       --taskbar-display: flex;
       --marquee-display: none;
       --title-gloss: block;
+      --start-bg: radial-gradient(circle at 32% 25%, #b8f2ff 0%, #2c8de0 48%, #0c3b78 100%);
+      --start-radius: 50%;
+      --win7-orb-img: url("assets/orb.gif");
     }
 
     [data-theme="xp"] {
-      --bg-fallback: #3a7bd5;
+      --bg-fallback: #245edb;
       --win-bg: #ece9d8;
       --win-border: 3px solid #0054e3;
-      --win-shadow: 3px 5px 14px rgba(0, 0, 0, 0.45), inset 1px 1px 0 #79b8ff;
-      --title-bg: linear-gradient(180deg, #0b88f5 0%, #0058ee 12%, #0046c7 86%, #00359c 100%);
+      --win-shadow: 3px 5px 14px rgba(0, 20, 60, 0.45), inset 1px 1px 0 #79b8ff;
+      --title-bg: linear-gradient(180deg, #0997ff 0%, #0058ee 11%, #0046c7 86%, #003399 100%);
       --title-text: #ffffff;
       --text: #141414;
       --muted: #4b4b45;
       --accent: #0054e3;
-      --accent-2: #2d7a1b;
+      --accent-2: #3c9d25;
       --panel-bg: #ffffff;
-      --panel-border: 1px solid #8a9fb5;
+      --panel-border: 1px solid #7f9db9;
       --card-bg: #f6f4eb;
       --card-border: 1px solid #c2bdb0;
       --btn-bg: linear-gradient(180deg, #ffffff 0%, #f1efe4 55%, #dcd7c6 100%);
@@ -88,6 +93,8 @@
       --taskbar-display: flex;
       --marquee-display: none;
       --title-gloss: block;
+      --start-bg: linear-gradient(180deg, #74d161 0%, #3da92b 14%, #2d8e1f 85%, #1d6813 100%);
+      --start-radius: 0 14px 14px 0;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -102,10 +109,7 @@
       position: relative;
     }
 
-    #wallpaper-canvas {
-      position: fixed; inset: 0; width: 100%; height: 100%;
-      z-index: 0; pointer-events: none;
-    }
+    #wallpaper-canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
 
     #crt-overlay {
       position: fixed; inset: 0; pointer-events: none; z-index: 900; opacity: 0;
@@ -156,13 +160,27 @@
       content: ""; display: var(--title-gloss); position: absolute; inset: 0 0 54% 0;
       background: linear-gradient(180deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0)); pointer-events: none;
     }
-    .win-controls { display: flex; gap: 3px; }
+    .win-controls { display: flex; gap: 3px; align-items: flex-start; position: relative; z-index: 2; }
     .win-box {
       width: 22px; height: 19px; display: grid; place-items: center; font-size: 11px; font-weight: 800;
       border-radius: 2px; background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.45);
       color: #fff; cursor: pointer;
     }
     .win-box.close { background: linear-gradient(180deg, #e05a47 0%, #b52a18 100%); }
+
+    [data-theme="win7"] .titlebar { padding: 0 8px 0 12px; height: 32px; }
+    [data-theme="win7"] .win-controls { gap: 0; align-self: flex-start; border-radius: 0 0 5px 5px; overflow: hidden; border: 1px solid rgba(255,255,255,0.45); border-top: none; }
+    [data-theme="win7"] .win-box {
+      width: 28px; height: 21px; border-radius: 0; border: none; border-right: 1px solid rgba(255,255,255,0.28);
+      background: linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(160,210,255,0.12) 55%, rgba(20,60,100,0.32) 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.45);
+    }
+    [data-theme="win7"] .win-box:hover { background: linear-gradient(180deg, rgba(160,225,255,0.65), rgba(30,130,215,0.75)); }
+    [data-theme="win7"] .win-box.close {
+      width: 44px; border-right: none;
+      background: linear-gradient(180deg, rgba(242,135,120,0.85) 0%, rgba(204,58,42,0.88) 50%, rgba(145,25,18,0.92) 100%);
+    }
+    [data-theme="win7"] .win-box.close:hover { background: linear-gradient(180deg, #ff7b6b, #d9261c); }
 
     .address-bar {
       display: flex; align-items: center; gap: 8px; padding: 6px 12px;
@@ -202,18 +220,13 @@
     .stat:last-child { border-bottom: none; }
     .counter-box { font-family: "Courier New", monospace; font-weight: 800; padding: 2px 6px; background: #0c0f14; color: #a3f77a; }
 
-    select, .text-input {
+    select {
       width: 100%; padding: 6px 8px; font-size: 11.5px; font-family: inherit;
       background: var(--card-bg); color: var(--text); border: var(--panel-border); border-radius: 2px;
     }
 
     .eq-bars { display: flex; align-items: flex-end; gap: 3px; height: 24px; margin: 8px 0; padding: 4px; background: #0d1117; border: 1px inset #4d5869; }
     .eq-bar { flex: 1; height: 16%; background: linear-gradient(180deg, #6ee7ff, #22c55e); transition: height 0.12s ease; }
-
-    .sub-note { font-size: 10.5px; line-height: 1.4; opacity: 0.62; margin-bottom: 8px; }
-    .shout-list { max-height: 150px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
-    .shout-item { font-size: 11px; line-height: 1.4; padding: 5px 7px; background: rgba(0, 0, 0, 0.18); border: 1px solid rgba(128, 128, 128, 0.3); }
-    .shout-item strong { color: var(--accent); }
 
     .badges-88x31 { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; }
     .b88 {
@@ -229,22 +242,23 @@
     h2 { font-size: 15px; margin: 14px 0 7px; color: var(--accent); }
     h3 { font-size: 13.5px; margin-bottom: 4px; }
     p, li { font-size: 12.5px; line-height: 1.55; color: var(--muted); }
-    ul { padding-left: 18px; }
 
     .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin-top: 10px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)); gap: 10px; margin-top: 10px; }
     .card { background: var(--card-bg); border: var(--card-border); border-radius: var(--radius); overflow: hidden; }
     .card-body { padding: 11px; }
+
+    .about-strip {
+      margin-top: 10px; padding: 10px 12px;
+      background: var(--card-bg); border: var(--card-border); border-radius: var(--radius);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
 
     .photo-slot {
       position: relative; width: 100%; height: 132px; background: #0d1219;
       border-bottom: 1px solid rgba(128, 128, 128, 0.35); overflow: hidden;
     }
     .photo-slot img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .photo-fallback {
-      position: inset 0; padding: 10px; font-size: 11px; color: var(--muted);
-      display: flex; flex-direction: column; justify-content: center; gap: 4px;
-    }
 
     .manifest-box {
       display: grid; grid-template-columns: 220px 1fr; gap: 12px; align-items: center;
@@ -264,33 +278,166 @@
     }
 
     .start-popover {
-      position: fixed; left: 10px; bottom: 46px; z-index: 950; width: 300px; display: none;
-      background: var(--win-bg); border: var(--win-border); border-radius: var(--radius);
-      box-shadow: var(--win-shadow); padding: 10px; backdrop-filter: blur(var(--blur));
+      position: fixed; left: 0; bottom: 40px; z-index: 950;
+      width: 390px; max-width: 100vw;
+      display: none; flex-direction: column; overflow: visible;
+      border-radius: 6px 6px 0 0;
+      background: var(--title-bg); border: var(--win-border); border-left: none; border-bottom: none;
+      box-shadow: 6px -6px 24px rgba(0, 0, 0, 0.52);
+      backdrop-filter: blur(var(--blur)); -webkit-backdrop-filter: blur(var(--blur));
     }
-    .start-popover.open { display: block; }
-    .start-popover a {
-      display: block; padding: 6px 8px; margin-bottom: 4px; color: var(--text); text-decoration: none;
-      font-size: 12px; background: var(--card-bg); border: var(--card-border);
+    .start-popover.open { display: flex; }
+    .start-header { display: flex; align-items: center; gap: 12px; padding: 10px 12px; color: #fff; font-weight: 800; }
+    .start-header img {
+      width: 50px; height: 50px; object-fit: cover; border-radius: 6px;
+      border: 2px solid rgba(255,255,255,0.88);
     }
+    .start-columns { display: grid; grid-template-columns: 1.15fr 0.85fr; min-height: 320px; background: var(--panel-bg); border-radius: 4px; margin: 0 6px; overflow: hidden; }
+    .start-left { padding: 10px; border-right: 1px solid rgba(128,128,128,0.28); display: flex; flex-direction: column; gap: 7px; }
+    .start-right { padding: 10px; display: flex; flex-direction: column; gap: 5px; background: rgba(110, 231, 255, 0.06); }
+    .start-label { font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
+    .start-link { display: block; padding: 6px 8px; color: var(--text); text-decoration: none; font-size: 12px; border-radius: 3px; background: var(--card-bg); border: 1px solid rgba(128,128,128,0.25); }
+    .start-link:hover { border-color: var(--accent); }
+    .start-footer { display: flex; align-items: center; justify-content: flex-end; padding: 8px 12px; background: var(--title-bg); }
+
+    /* Windows 7 Aero Start Menu: аватарка строго над правой колонкой разделов */
+    [data-theme="win7"] .start-popover {
+      width: 420px;
+      border-radius: 7px 7px 0 0;
+      background: linear-gradient(180deg, rgba(105, 166, 228, 0.82) 0%, rgba(28, 72, 128, 0.96) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.78);
+      box-shadow: 0 10px 34px rgba(0, 14, 34, 0.72), inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+    }
+    [data-theme="win7"] .start-header {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 142px;
+      padding: 6px 7px 10px;
+      align-items: center;
+      gap: 0;
+    }
+    [data-theme="win7"] .start-header-user {
+      grid-column: 2;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-top: 28px;
+    }
+    [data-theme="win7"] .start-header img {
+      position: absolute;
+      top: -28px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 56px;
+      height: 56px;
+      border-radius: 5px;
+      border: 2px solid #ffffff;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(120, 200, 255, 0.85);
+    }
+    [data-theme="win7"] .start-header-meta { text-align: center; }
+    [data-theme="win7"] .start-columns {
+      grid-template-columns: 1fr 142px;
+      background: transparent;
+      margin: 0 7px;
+      gap: 0;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+    }
+    [data-theme="win7"] .start-left {
+      order: 1;
+      background: #ffffff;
+      color: #162336;
+      border-right: 1px solid rgba(110, 155, 205, 0.55);
+    }
+    [data-theme="win7"] .start-left .start-label { color: #1b5ea8; }
+    [data-theme="win7"] .start-left .start-link,
+    [data-theme="win7"] .start-left select {
+      background: #f5f9fd;
+      color: #162336;
+      border-color: rgba(110, 155, 205, 0.45);
+    }
+    [data-theme="win7"] .start-right {
+      order: 2;
+      background: linear-gradient(180deg, rgba(46, 108, 176, 0.92), rgba(24, 62, 112, 0.96));
+      color: #eef6ff;
+    }
+    [data-theme="win7"] .start-right .start-link {
+      background: transparent;
+      border-color: transparent;
+      color: #eef6ff;
+    }
+    [data-theme="win7"] .start-right .start-link:hover {
+      background: rgba(160, 220, 255, 0.25);
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+    [data-theme="win7"] .start-footer { background: rgba(22, 58, 104, 0.78); }
 
     .taskbar {
-      display: var(--taskbar-display); position: fixed; inset: auto 0 0 0; height: 38px;
-      align-items: center; justify-content: space-between; padding: 0 10px; z-index: 60; color: #fff; font-size: 12px;
+      display: var(--taskbar-display); position: fixed; inset: auto 0 0 0; height: 40px;
+      align-items: center; justify-content: space-between; padding: 0 0 0 4px; z-index: 60; color: #fff; font-size: 12px;
     }
-    [data-theme="win7"] .taskbar { background: linear-gradient(180deg, rgba(22, 48, 78, 0.84), rgba(7, 19, 36, 0.94)); }
-    [data-theme="xp"] .taskbar { background: linear-gradient(180deg, #3169d6, #163d96); }
-    .start-btn { cursor: pointer; padding: 4px 12px; font-weight: 800; color: #fff; }
-    .tray-clock { padding: 3px 9px; background: rgba(0, 0, 0, 0.25); font-weight: 700; }
+    [data-theme="win7"] .taskbar {
+      padding: 0 10px 0 6px;
+      background: linear-gradient(180deg, rgba(22, 48, 78, 0.78), rgba(7, 19, 36, 0.94));
+      backdrop-filter: blur(12px); border-top: 1px solid rgba(255,255,255,0.28);
+    }
+    [data-theme="xp"] .taskbar {
+      padding-left: 0;
+      background: linear-gradient(180deg, #245edb, #1941a5);
+      border-top: 1px solid #6b9eff;
+    }
+    .start-btn {
+      cursor: pointer; height: 40px; padding: 0 18px 0 12px;
+      font-weight: 800; color: #fff; border: none;
+      background: var(--start-bg); border-radius: var(--start-radius);
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      flex-shrink: 0;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.65); transition: box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    [data-theme="xp"] .start-btn {
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), 2px 0 6px rgba(0,0,0,0.35);
+    }
+    [data-theme="win7"] .start-btn {
+      width: 42px; height: 42px; padding: 0; border-radius: 50%;
+      flex: 0 0 42px;
+      transform: translateY(-2px);
+      border: 1.5px solid rgba(255,255,255,0.84);
+      background: var(--win7-orb-img) center/cover no-repeat, var(--start-bg);
+      box-shadow: 0 0 12px rgba(100, 210, 255, 0.75), inset 0 2px 4px rgba(255,255,255,0.7);
+    }
+    [data-theme="win7"] .start-btn:hover {
+      filter: brightness(1.16);
+      box-shadow: 0 0 20px rgba(130, 238, 255, 0.98), inset 0 2px 5px rgba(255,255,255,0.92);
+    }
+
+    .tray-panel {
+      display: flex; align-items: center; gap: 8px; height: 100%; padding: 0 4px;
+      background: transparent;
+    }
+    [data-theme="xp"] .tray-panel {
+      padding: 0 12px;
+      background: linear-gradient(180deg, #1796f0 0%, #0f7cd4 100%);
+      border-left: 1px solid #6ec2ff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+    .tray-actions { display: flex; align-items: center; gap: 4px; }
+    .tray-icon-btn {
+      width: 24px; height: 24px; display: grid; place-items: center;
+      border-radius: 3px; color: #fff; text-decoration: none;
+      background: rgba(255, 255, 255, 0.12);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .tray-icon-btn:hover { background: rgba(255, 255, 255, 0.28); transform: translateY(-1px); }
+    .tray-clock { font-weight: 700; white-space: nowrap; }
 
     #notice {
-      position: fixed; bottom: 48px; right: 16px; z-index: 1000; padding: 8px 14px;
+      position: fixed; bottom: 50px; right: 16px; z-index: 1000; padding: 8px 14px;
       background: #111827; color: #e5f6ff; border: 1px solid #38bdf8; font-size: 12px; font-weight: 700; display: none;
     }
 
-    @media (max-width: 860px) {
-      .layout, .grid-2, .manifest-box { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 860px) { .layout, .grid-2, .manifest-box { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -308,17 +455,17 @@
       </div>
       <div class="switcher-group">
         <button class="btn" id="crtQuickBtn">CRT: ВЫКЛ</button>
-        <button class="btn" id="musicQuickBtn">▶ Звук</button>
+        <button class="btn" id="musicQuickBtn">▶ Музыка</button>
       </div>
     </div>
 
     <div class="marquee-bar">
-      <marquee scrollamount="4">*** @faerolegacy · Реальные фото заливай в assets/ · Чат помощи локальный (для общих комментов подключай Giscus) · Репорт о клоне в «Пуске» ***</marquee>
+      <marquee scrollamount="4">*** @faerolegacy · Цифровой архив старого железа и эстетики 2000-х · t.me/faeroLegacy ***</marquee>
     </div>
 
     <div class="window" id="main-window">
       <div class="titlebar">
-        <span>FaeroLegacy — Архив ретро-эстетики и железа [v2.2]</span>
+        <span>FaeroLegacy — Архив ретро-эстетики и железа</span>
         <div class="win-controls">
           <button class="win-box" id="btn-min">_</button>
           <button class="win-box" id="btn-max">□</button>
@@ -349,41 +496,31 @@
             <div style="font-size:14px;font-weight:800;margin-bottom:5px;">@faerolegacy</div>
             <div class="stat"><span>Статус</span><strong style="color:#4ade80;">ONLINE</strong></div>
             <div class="stat"><span>Эпоха</span><strong>2001–2013</strong></div>
-            <div class="stat"><span>Визиты (локально)</span><span class="counter-box" id="visitor-counter">001337</span></div>
+            <div class="stat"><span>Визиты</span><span class="counter-box" id="visitor-counter">000001</span></div>
           </div>
 
           <div class="panel">
-            <div style="font-size:12px;font-weight:800;color:var(--accent);margin-bottom:5px;">Плеер и звуки</div>
+            <div style="font-size:12px;font-weight:800;color:var(--accent);margin-bottom:5px;">Фоновая музыка</div>
             <select id="sound-select">
-              <option value="music.mp3">Файл: music.mp3</option>
-              <option value="xp-startup.mp3">Файл: xp-startup.mp3</option>
-              <option value="synth:xp">Синт: опенинг XP (фолбэк)</option>
-              <option value="synth:arp">Синт: Aero Night Arp</option>
+              <option value="music.mp3">music.mp3</option>
+              <option value="xp-startup.mp3">xp-startup.mp3</option>
+              <option value="loop:aero">Aero-эмбиент</option>
+              <option value="loop:2007">Old Web synth</option>
+              <option value="loop:xp">XP-pad</option>
             </select>
-            <audio id="audio-el" src="music.mp3" preload="metadata" style="display:none;"></audio>
+            <audio id="audio-el" src="music.mp3" loop preload="metadata" style="display:none;"></audio>
             <div class="eq-bars" id="eq-bars">
               <div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div>
               <div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div>
             </div>
-            <button class="btn" id="musicBtn" style="width:100%;justify-content:center;">▶ Запустить</button>
-          </div>
-
-          <div class="panel">
-            <div style="font-size:12px;font-weight:800;margin-bottom:4px;">Чат помощи</div>
-            <div class="sub-note">Знающие люди, которые заходят на сайт, могут помочь с твоей проблемой по железу или софту. На GitHub Pages без сервера сообщения хранятся только у тебя в браузере.</div>
-            <div class="shout-list" id="shout-list"></div>
-            <form id="shout-form" style="display:flex;flex-direction:column;gap:5px;">
-              <input class="text-input" id="shout-name" type="text" placeholder="Ник" maxlength="20" />
-              <input class="text-input" id="shout-msg" type="text" placeholder="Опиши проблему или заметку..." maxlength="140" />
-              <button class="btn" type="submit" style="justify-content:center;">Оставить локально</button>
-            </form>
+            <button class="btn" id="musicBtn" style="width:100%;justify-content:center;">▶ Включить</button>
           </div>
 
           <div class="panel">
             <div style="font-size:11px;font-weight:800;margin-bottom:6px;text-align:center;">Кликабельные бейджи</div>
             <div class="badges-88x31">
               <button class="b88" type="button" data-badge="crt">CRT 4:3<br/>SCANLINES</button>
-              <button class="b88" type="button" data-badge="xp">XP CHIME<br/>SOUND</button>
+              <button class="b88" type="button" data-badge="xp">XP<br/>THEME</button>
               <button class="b88" type="button" data-badge="2007">OLD WEB<br/>2007</button>
               <button class="b88" type="button" data-badge="aero">WIN 7<br/>AERO</button>
             </div>
@@ -392,21 +529,17 @@
 
         <main class="panel">
           <section class="tab-pane active" id="tab-home">
-            <h1>FAEROLEGACY — Архив без глянца</h1>
-            <p>Живой уголок про ЭЛТ-экраны, DVD-RW, софтмоды консолей и старые трубки. Никаких «идеальных» нейро-картинок — сюда ставятся реальные фото из репозитория.</p>
+            <h1>FAEROLEGACY — Цифровой архив</h1>
+            <p>Добро пожаловать в @faerolegacy — архив старых интерфейсов, ЭЛТ-экранов, оптических носителей, консолей и мобильной техники 2000-х.</p>
 
             <div class="manifest-box">
               <div class="photo-slot" style="height:145px;border:1px solid rgba(128,128,128,0.4);">
-                <img src="assets/manifest.jpg" alt="Манифест @faerolegacy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
-                <div class="photo-fallback" style="display:none;">
-                  <strong>Слот под реальное фото</strong>
-                  <span>Положи <code>assets/manifest.jpg</code> в репо (свои телефоны + диск).</span>
-                </div>
+                <img src="assets/manifest.jpg" alt="Манифест @faerolegacy" onerror="this.style.opacity='0.15'" />
               </div>
               <div>
                 <span class="tag">Манифест</span>
-                <h3>Своё железо вместо генератора</h3>
-                <p>Вместо нарисованного кружка здесь должен быть твой реальный кадр со стола или скамейки. Как только зальёшь файл в <code>assets/</code>, он подхватится сам.</p>
+                <h3>Сохраняем атмосферу эпохи</h3>
+                <p>Живые форматы, фоновая музыка, кинескопная картинка и память о железе, которое задавало тон до плоского минимализма.</p>
                 <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
                   <button class="btn" id="copyMainBtn">Копировать @faerolegacy</button>
                   <button class="btn" onclick="openTab('crt')">Открыть CRT &amp; DVD</button>
@@ -414,53 +547,50 @@
               </div>
             </div>
 
+            <div class="about-strip">
+              <div>
+                <span class="tag">О нас</span>
+                <h3>Кто ведёт архив</h3>
+                <p>Независимый цифровой архив ретро-железа и интерфейсов. Владелец: <strong>ryzanyk</strong> · Проект: <strong>@faerolegacy</strong>.</p>
+              </div>
+              <a class="btn" href="https://t.me/faeroLegacy" target="_blank" rel="noreferrer">Канал в Telegram</a>
+            </div>
+
             <h2>Разделы архива</h2>
             <div class="grid-2">
               <article class="card">
-                <div class="photo-slot">
-                  <img src="assets/crt.jpg" alt="CRT и DVD-RW" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
-                  <div class="photo-fallback" style="display:none;"><strong>assets/crt.jpg</strong><span>Фото кинескопа, RCA-кабелей или DVD-RW меню.</span></div>
-                </div>
+                <div class="photo-slot"><img src="assets/crt.jpg" alt="CRT и DVD-RW" onerror="this.style.opacity='0.15'" /></div>
                 <div class="card-body">
                   <span class="tag">PAL · 576i</span>
                   <h3>Архив CRT &amp; DVD</h3>
-                  <p>Захват через USB-карту и OBS, нарезка болванок и проверка развёртки на реальном ТВ.</p>
+                  <p>Кинескопы, композит/RGB, захват аналогового видео и домашние DVD-RW коллекции.</p>
                 </div>
               </article>
 
               <article class="card">
-                <div class="photo-slot">
-                  <img src="assets/xbox.jpg" alt="Xbox 360" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
-                  <div class="photo-fallback" style="display:none;"><strong>assets/xbox.jpg</strong><span>Фото консоли, дашборда Aurora или геймпада.</span></div>
-                </div>
+                <div class="photo-slot"><img src="assets/xbox.jpg" alt="Xbox 360" onerror="this.style.opacity='0.15'" /></div>
                 <div class="card-body">
                   <span class="tag">Xbox 360</span>
                   <h3>Консоли &amp; Софтмоды</h3>
-                  <p>Заметки по Aurora, DashLaunch, плагинам и бэкапам сохранений без лишней воды.</p>
+                  <p>Поколения приставок, альтернативные оболочки и история домашнего гейминга.</p>
                 </div>
               </article>
 
               <article class="card">
-                <div class="photo-slot">
-                  <img src="assets/mobile.jpg" alt="Мобильный музей" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
-                  <div class="photo-fallback" style="display:none;"><strong>assets/mobile.jpg</strong><span>Фото Lumia, Galaxy, Xperia или iPhone 4s.</span></div>
-                </div>
+                <div class="photo-slot"><img src="assets/mobile.jpg" alt="Мобильный музей" onerror="this.style.opacity='0.15'" /></div>
                 <div class="card-body">
                   <span class="tag">2005–2012</span>
                   <h3>Мобильный музей</h3>
-                  <p>Старые прошивки, рингтоны, кастомные ROM и разбор мелких косяков железа.</p>
+                  <p>Symbian, Windows Phone, Sony Ericsson, HTC, ранний Android и iOS 6.</p>
                 </div>
               </article>
 
               <article class="card">
-                <div class="photo-slot">
-                  <img src="assets/eras.jpg" alt="Эпохи и системы" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
-                  <div class="photo-fallback" style="display:none;"><strong>assets/eras.jpg</strong><span>Скриншот рабочего стола XP, Win7 или 2007.</span></div>
-                </div>
+                <div class="photo-slot"><img src="assets/eras.jpg" alt="Эпохи и системы" onerror="this.style.opacity='0.15'" /></div>
                 <div class="card-body">
                   <span class="tag">Интерфейсы</span>
                   <h3>Эпохи &amp; Системы</h3>
-                  <p>Сравнение рамок, шрифтов и прозрачности между Old Web 2007, XP Luna и Windows 7 Aero.</p>
+                  <p>Эволюция рабочего стола от Old Web 2007 и XP Luna до стекла Windows 7 Aero.</p>
                 </div>
               </article>
             </div>
@@ -468,102 +598,232 @@
 
           <section class="tab-pane" id="tab-crt">
             <h1>Архив CRT &amp; DVD</h1>
-            <ul>
-              <li><strong>Сигнал:</strong> композит/S-Video даёт мягкий блюр, RGB/SCART — чёткую линию без мыла.</li>
-              <li><strong>DVD-RW:</strong> перед финальной записью проверяй тайминги меню и громкость дорожек.</li>
-              <li><strong>Архивирование:</strong> храни сырой захват отдельно от пережатых роликов для соцсетей.</li>
-            </ul>
+            <div class="grid-2">
+              <div class="card"><div class="card-body"><span class="tag">PAL / NTSC</span><h3>Развёртка</h3><p>PAL 576i (50 Гц) и NTSC 480i (59.94 Гц) — разная геометрия кадра, цветность и плавность движения на ЭЛТ.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">Кабели</span><h3>Композит vs RGB</h3><p>Композит даёт мягкий аналоговый блюр, а S-Video, SCART RGB и компонент — чёткий контур.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">Носители</span><h3>CD, DVD-R и DVD-RW</h3><p>Физические диски с меню, обложками и домашними записями для бытовых плееров.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">Захват</span><h3>Оцифровка</h3><p>Сырой поток через USB-карту захвата и OBS лучше хранить отдельно от финальных роликов.</p></div></div>
+            </div>
           </section>
 
           <section class="tab-pane" id="tab-consoles">
             <h1>Консоли &amp; Софтмоды</h1>
-            <ul>
-              <li><strong>Софтмод:</strong> держи чистую копию NAND/конфигов и список установленных плагинов.</li>
-              <li><strong>Охлаждение:</strong> пыль и высохшая паста убивают железо быстрее любых багов дашборда.</li>
-            </ul>
+            <div class="grid-2">
+              <div class="card"><div class="card-body"><span class="tag">3–4 поколение</span><h3>8-bit и 16-bit</h3><p>Dendy, Sega Mega Drive и картриджи, рассчитанные под кинескоп 4:3.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">5–6 поколение</span><h3>PS1 / PS2 / Xbox</h3><p>3D-графика, CD/DVD-носители, карты памяти и первые медиацентры.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">7 поколение</span><h3>Xbox 360 &amp; PS3</h3><p>HD-эпоха, смена дашбордов, софтмоды и альтернативные оболочки Aurora / FreeStyle.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">Уход</span><h3>Железо и бэкапы</h3><p>Чистка от пыли, замена термопасты и чистые копии конфигов/сейвов.</p></div></div>
+            </div>
           </section>
 
           <section class="tab-pane" id="tab-mobile">
             <h1>Мобильный музей</h1>
             <div class="grid-3">
-              <div class="card"><div class="card-body"><span class="tag">Windows Phone</span><h3>Lumia</h3><p>Живые плитки, разблокировка и архив XAP/APPX.</p></div></div>
-              <div class="card"><div class="card-body"><span class="tag">Android</span><h3>Galaxy S4 / S10+</h3><p>Кастомные прошивки, камеры и работа со старым софтом.</p></div></div>
-              <div class="card"><div class="card-body"><span class="tag">iOS 6</span><h3>iPhone 4s</h3><p>Скевоморфизм, старые сертификаты и проверка батареи.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">Symbian / WP</span><h3>Nokia &amp; Lumia</h3><p>S60, живые плитки Metro и старые системные папки.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">Walkman / Cyber-shot</span><h3>Sony Ericsson</h3><p>Музыкальные трубки, джойстики, M2-карты и фирменный софт.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">Sense / WM</span><h3>HTC</h3><p>Коммуникаторы, ранний Android и узнаваемые виджеты.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">Android</span><h3>Samsung Galaxy</h3><p>От ранних сборок до кастомных прошивок и экспериментов с камерой.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">iOS 6</span><h3>iPhone</h3><p>Скевоморфизм, Retina-эпоха и сохранение старых версий системы.</p></div></div>
             </div>
           </section>
 
           <section class="tab-pane" id="tab-eras">
             <h1>Эпохи &amp; Системы</h1>
-            <p>Переключатель сверху меняет темы на лету: Old Web 2007 — сетка и рамки, XP — Luna и холмы, Win 7 — стекло и волны.</p>
+            <div class="grid-2">
+              <div class="card"><div class="card-body"><span class="tag">1995–2000</span><h3>Classic Desktop</h3><p>Windows 95/98, серые объёмные окна, dial-up и первые ПК.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">2001–2004</span><h3>Windows XP Luna</h3><p>Синяя панель задач, зелёный «Пуск» и холмы Bliss.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">2005–2009</span><h3>Old Web 2007</h3><p>Персональные сайты, бейджи 88×31, бегущие строки и рамки.</p></div></div>
+              <div class="card"><div class="card-body"><span class="tag">2009–2012</span><h3>Windows 7 Aero</h3><p>Прозрачное стекло, светящиеся волны и глубина.</p></div></div>
+            </div>
           </section>
 
           <section class="tab-pane" id="tab-socials">
             <h1>Соцсети &amp; Контакты</h1>
+            <p>Официальный знак архива: <code>t.me/faeroLegacy</code>.</p>
             <div class="grid-2">
               <div class="card"><div class="card-body"><h3>Telegram</h3><a class="btn" href="https://t.me/faeroLegacy" target="_blank" rel="noreferrer">t.me/faeroLegacy</a></div></div>
-              <div class="card"><div class="card-body"><h3>YouTube</h3><a class="btn" href="https://youtube.com/@faerolegacy?si=ARW2_woZBAPufs5d" target="_blank" rel="noreferrer">youtube.com/@faerolegacy</a></div></div>
-              <div class="card"><div class="card-body"><h3>Instagram</h3><a class="btn" href="https://www.instagram.com/faerolegacy?cnvx=MTdmb3NoeWNlZWx6Mw%3D%3D&utm_source=qr" target="_blank" rel="noreferrer">Открыть Instagram</a></div></div>
-              <div class="card"><div class="card-body"><h3>TikTok</h3><a class="btn" href="https://www.tiktok.com/@faerolegacy?_r=1&_t=ZP-9CdPa2DWH7O" target="_blank" rel="noreferrer">Открыть TikTok</a></div></div>
+              <div class="card"><div class="card-body"><h3>YouTube</h3><a class="btn" href="https://youtube.com/@faerolegacy" target="_blank" rel="noreferrer">youtube.com/@faerolegacy</a></div></div>
+              <div class="card"><div class="card-body"><h3>Instagram</h3><a class="btn" href="https://www.instagram.com/faerolegacy" target="_blank" rel="noreferrer">instagram.com/faerolegacy</a></div></div>
+              <div class="card"><div class="card-body"><h3>TikTok</h3><a class="btn" href="https://www.tiktok.com/@faerolegacy" target="_blank" rel="noreferrer">tiktok.com/@faerolegacy</a></div></div>
             </div>
           </section>
         </main>
       </div>
 
       <div class="win-footer">
-        <span>@faerolegacy · Архив ретро-железа</span>
-        <span>Репорт о клоне — через «Пуск»</span>
+        <span>@faerolegacy · ryzanyk · t.me/faeroLegacy</span>
+        <span>Архив ретро-железа и интерфейсов</span>
       </div>
     </div>
   </div>
 
   <div class="start-popover" id="start-popover">
-    <div style="font-size:12px;font-weight:800;margin-bottom:6px;">@faerolegacy — Пуск</div>
-    <a href="https://t.me/faeroLegacy" target="_blank" rel="noreferrer">Telegram</a>
-    <a href="https://www.instagram.com/faerolegacy?cnvx=MTdmb3NoeWNlZWx6Mw%3D%3D&utm_source=qr" target="_blank" rel="noreferrer">Instagram</a>
-    <a href="https://www.tiktok.com/@faerolegacy?_r=1&_t=ZP-9CdPa2DWH7O" target="_blank" rel="noreferrer">TikTok</a>
-    <a href="https://youtube.com/@faerolegacy?si=ARW2_woZBAPufs5d" target="_blank" rel="noreferrer">YouTube</a>
-    <input class="text-input" id="clone-input" type="text" placeholder="Ссылка или @ник клона" style="margin-top:6px;" />
-    <button class="btn" id="copy-clone-btn" style="width:100%;justify-content:center;margin-top:5px;">Скопировать репорт о клоне</button>
+    <div class="start-header">
+      <div class="start-header-meta">
+        <div style="font-size:14px;">@faerolegacy</div>
+        <div style="font-size:11px;opacity:0.85;">Цифровой архив</div>
+      </div>
+      <div class="start-header-user">
+        <img src="icon.jpg" alt="ryzanyk" onerror="this.style.opacity='0.2'" />
+      </div>
+    </div>
+    <div class="start-columns">
+      <div class="start-left">
+        <div class="start-label">Фоновая музыка</div>
+        <select id="start-sound-select">
+          <option value="music.mp3">music.mp3</option>
+          <option value="xp-startup.mp3">xp-startup.mp3</option>
+          <option value="loop:aero">Aero-эмбиент</option>
+          <option value="loop:2007">Old Web synth</option>
+          <option value="loop:xp">XP-pad</option>
+        </select>
+        <button class="btn" id="start-play-btn" type="button" style="justify-content:center;">▶ Включить</button>
+        <div class="start-label" style="margin-top:8px;">Быстрые действия</div>
+        <button class="btn" id="start-crt-btn" type="button" style="justify-content:center;">CRT-эффект</button>
+        <button class="btn" id="start-copy-btn" type="button" style="justify-content:center;">Скопировать @faerolegacy</button>
+      </div>
+      <div class="start-right">
+        <div class="start-label">Разделы</div>
+        <a class="start-link" href="#home" data-start-tab="home">Главная</a>
+        <a class="start-link" href="#crt" data-start-tab="crt">CRT &amp; DVD</a>
+        <a class="start-link" href="#consoles" data-start-tab="consoles">Консоли</a>
+        <a class="start-link" href="#mobile" data-start-tab="mobile">Мобильный музей</a>
+        <a class="start-link" href="#eras" data-start-tab="eras">Эпохи</a>
+        <a class="start-link" href="#socials" data-start-tab="socials">Соцсети</a>
+      </div>
+    </div>
+    <div class="start-footer">
+      <a class="btn" href="https://t.me/faeroLegacy" target="_blank" rel="noreferrer">Присоединиться к архиву</a>
+    </div>
   </div>
 
   <div class="taskbar">
-    <button class="start-btn" id="start-btn" type="button">Пуск</button>
-    <span class="tray-clock" id="clock">00:00</span>
+    <button class="start-btn" id="start-btn" type="button" aria-label="Пуск">Пуск</button>
+    <div class="tray-panel" aria-label="Область уведомлений">
+      <div class="tray-actions" aria-label="Быстрые действия">
+        <a class="tray-icon-btn" href="https://t.me/faeroLegacy" target="_blank" rel="noreferrer" title="Telegram" aria-label="Telegram">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21.4 3.6L2.8 10.8c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 11-6.9c.5-.3 1-.1.6.2l-8.9 8-.3 4.9c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3-14.2c.3-1.2-.4-1.7-1.2-1.4z"/>
+          </svg>
+        </a>
+        <a class="tray-icon-btn" href="https://www.tiktok.com/@faerolegacy" target="_blank" rel="noreferrer" title="TikTok" aria-label="TikTok">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16.6 3c.5 2.1 1.8 3.4 3.9 3.7v3.1c-1.5 0-2.8-.5-3.9-1.3v6.8a6.2 6.2 0 1 1-6.2-6.2c.4 0 .8 0 1.2.1v3.2a3.1 3.1 0 1 0 2.1 3V3h3.1z"/>
+          </svg>
+        </a>
+      </div>
+      <span class="tray-clock" id="clock">00:00</span>
+    </div>
   </div>
 
   <script>
+    const WIN7_ORB_SVG = `<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="10.5" fill="rgba(255,255,255,0.14)"/>
+      <path d="M5.2 7.5L11.2 6.6V11.4H5.2V7.5Z" fill="#ff6b4a"/>
+      <path d="M12.4 6.4L18.8 5.4V11.4H12.4V6.4Z" fill="#9be34d"/>
+      <path d="M5.2 12.6H11.2V17.4L5.2 16.5V12.6Z" fill="#4cc3ff"/>
+      <path d="M12.4 12.6H18.8V18.6L12.4 17.6V12.6Z" fill="#ffd15c"/>
+    </svg>`;
+
+    const XP_START_SVG = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M3.2 6.6L10.8 5.5V11.3H3.2V6.6Z" fill="#ff5a36"/>
+      <path d="M12.2 5.3L20.8 4.1V11.3H12.2V5.3Z" fill="#8fd639"/>
+      <path d="M3.2 12.7H10.8V18.5L3.2 17.4V12.7Z" fill="#29b6ff"/>
+      <path d="M12.2 12.7H20.8V19.9L12.2 18.7V12.7Z" fill="#ffc93c"/>
+    </svg>`;
+
     const wpCanvas = document.getElementById("wallpaper-canvas");
     const wpCtx = wpCanvas.getContext("2d");
+
     function drawWallpaper(theme) {
       const w = (wpCanvas.width = window.innerWidth);
       const h = (wpCanvas.height = window.innerHeight);
       wpCtx.clearRect(0, 0, w, h);
+
       if (theme === "oldweb") {
         wpCtx.fillStyle = "#14181f"; wpCtx.fillRect(0, 0, w, h);
         wpCtx.strokeStyle = "rgba(255,255,255,0.035)";
         for (let x = 0; x < w; x += 24) { wpCtx.beginPath(); wpCtx.moveTo(x, 0); wpCtx.lineTo(x, h); wpCtx.stroke(); }
         for (let y = 0; y < h; y += 24) { wpCtx.beginPath(); wpCtx.moveTo(0, y); wpCtx.lineTo(w, y); wpCtx.stroke(); }
       } else if (theme === "win7") {
-        const g = wpCtx.createLinearGradient(0, 0, w, h);
-        g.addColorStop(0, "#051933"); g.addColorStop(0.5, "#0d3d6e"); g.addColorStop(1, "#07223d");
-        wpCtx.fillStyle = g; wpCtx.fillRect(0, 0, w, h);
+        const sky = wpCtx.createLinearGradient(0, 0, 0, h);
+        sky.addColorStop(0, "#093a6e"); sky.addColorStop(0.45, "#1984d1"); sky.addColorStop(0.78, "#6ee2d8"); sky.addColorStop(1, "#0b526e");
+        wpCtx.fillStyle = sky; wpCtx.fillRect(0, 0, w, h);
+
+        const sun = wpCtx.createRadialGradient(w * 0.52, h * 0.34, 10, w * 0.52, h * 0.34, w * 0.5);
+        sun.addColorStop(0, "rgba(255, 255, 255, 0.72)");
+        sun.addColorStop(0.32, "rgba(130, 235, 255, 0.36)");
+        sun.addColorStop(1, "rgba(0, 0, 0, 0)");
+        wpCtx.fillStyle = sun; wpCtx.fillRect(0, 0, w, h);
+
+        wpCtx.save();
+        for (let i = 0; i < 3; i++) {
+          wpCtx.beginPath();
+          wpCtx.moveTo(-50, h * (0.72 + i * 0.08));
+          wpCtx.bezierCurveTo(w * 0.3, h * (0.35 + i * 0.06), w * 0.65, h * (0.95 - i * 0.05), w + 50, h * (0.48 + i * 0.07));
+          wpCtx.strokeStyle = `rgba(255, 255, 255, ${0.22 - i * 0.05})`;
+          wpCtx.lineWidth = 28 - i * 7;
+          wpCtx.stroke();
+        }
+        const bubbles = [[0.14, 0.25, 42], [0.84, 0.22, 58], [0.76, 0.72, 34], [0.22, 0.78, 48], [0.62, 0.18, 22]];
+        bubbles.forEach(([bx, by, r]) => {
+          const g = wpCtx.createRadialGradient(w * bx - r * 0.3, h * by - r * 0.3, r * 0.1, w * bx, h * by, r);
+          g.addColorStop(0, "rgba(255,255,255,0.65)"); g.addColorStop(0.7, "rgba(180,245,255,0.18)"); g.addColorStop(1, "rgba(255,255,255,0.02)");
+          wpCtx.fillStyle = g; wpCtx.beginPath(); wpCtx.arc(w * bx, h * by, r, 0, Math.PI * 2); wpCtx.fill();
+        });
+        wpCtx.restore();
       } else {
-        const g = wpCtx.createLinearGradient(0, 0, 0, h * 0.62);
-        g.addColorStop(0, "#1d63cf"); g.addColorStop(0.65, "#6aa8f0"); g.addColorStop(1, "#c8e3fc");
-        wpCtx.fillStyle = g; wpCtx.fillRect(0, 0, w, h);
-        wpCtx.fillStyle = "#5b9e34"; wpCtx.fillRect(0, h * 0.62, w, h * 0.38);
+        const sky = wpCtx.createLinearGradient(0, 0, 0, h * 0.64);
+        sky.addColorStop(0, "#1554c0"); sky.addColorStop(0.55, "#4c95e8"); sky.addColorStop(1, "#cce5ff");
+        wpCtx.fillStyle = sky; wpCtx.fillRect(0, 0, w, h);
+        wpCtx.fillStyle = "#4f9a2d"; wpCtx.beginPath();
+        wpCtx.moveTo(0, h * 0.74); wpCtx.quadraticCurveTo(w * 0.28, h * 0.54, w * 0.62, h * 0.72);
+        wpCtx.lineTo(w, h * 0.66); wpCtx.lineTo(w, h); wpCtx.lineTo(0, h); wpCtx.fill();
+        wpCtx.fillStyle = "#69b83b"; wpCtx.beginPath();
+        wpCtx.moveTo(0, h * 0.84); wpCtx.quadraticCurveTo(w * 0.55, h * 0.68, w, h * 0.82);
+        wpCtx.lineTo(w, h); wpCtx.lineTo(0, h); wpCtx.fill();
       }
     }
 
     const root = document.documentElement;
+    const startBtn = document.getElementById("start-btn");
+    const startPop = document.getElementById("start-popover");
+
+    function applyWin7OrbIcon() {
+      const testImg = new Image();
+      testImg.onload = () => { startBtn.innerHTML = ""; };
+      testImg.onerror = () => { startBtn.innerHTML = WIN7_ORB_SVG; };
+      testImg.src = "assets/orb.gif";
+    }
+
+    function syncBadgesWithTheme(theme) {
+      document.querySelectorAll("[data-badge]").forEach((b) => {
+        const k = b.dataset.badge;
+        if (k !== "xp" && k !== "2007" && k !== "aero") return;
+        const active = (k === "xp" && theme === "xp") || (k === "2007" && theme === "oldweb") || (k === "aero" && theme === "win7");
+        b.classList.toggle("active", active);
+      });
+    }
+
     function setTheme(theme) {
       root.dataset.theme = theme;
+      if (theme === "oldweb") startPop.classList.remove("open");
       document.querySelectorAll("[data-theme-btn]").forEach((b) => b.classList.toggle("active", b.dataset.themeBtn === theme));
+      if (theme === "win7") {
+        startBtn.innerHTML = WIN7_ORB_SVG;
+        applyWin7OrbIcon();
+      } else if (theme === "xp") {
+        startBtn.innerHTML = `${XP_START_SVG}<span>Пуск</span>`;
+      } else {
+        startBtn.textContent = "Пуск";
+      }
+      syncBadgesWithTheme(theme);
       drawWallpaper(theme);
     }
+
     document.querySelectorAll("[data-theme-btn]").forEach((b) => b.addEventListener("click", () => setTheme(b.dataset.themeBtn)));
     window.addEventListener("resize", () => drawWallpaper(root.dataset.theme));
-    drawWallpaper("oldweb");
+    setTheme("oldweb");
 
     function openTab(id) {
       document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.tab === id));
@@ -580,12 +840,15 @@
     document.getElementById("btn-close").addEventListener("click", () => { winBody.style.display = "grid"; openTab("home"); });
 
     const crtQuickBtn = document.getElementById("crtQuickBtn");
+    const crtBadge = document.querySelector('[data-badge="crt"]');
     function setCRT(on) {
       document.body.classList.toggle("crt-on", on);
       crtQuickBtn.textContent = on ? "CRT: ВКЛ" : "CRT: ВЫКЛ";
       crtQuickBtn.classList.toggle("active", on);
+      crtBadge?.classList.toggle("active", on);
     }
     crtQuickBtn.addEventListener("click", () => setCRT(!document.body.classList.contains("crt-on")));
+    document.getElementById("start-crt-btn").addEventListener("click", () => setCRT(!document.body.classList.contains("crt-on")));
 
     const notice = document.getElementById("notice");
     function showNotice(text) {
@@ -595,112 +858,127 @@
       showNotice._t = setTimeout(() => (notice.style.display = "none"), 1800);
     }
 
-    document.getElementById("copyMainBtn").addEventListener("click", () => {
+    const VISIT_KEY = "faerolegacy_visits";
+    let visits = 1;
+    try {
+      visits = Number(localStorage.getItem(VISIT_KEY) || 0) + 1;
+      localStorage.setItem(VISIT_KEY, String(visits));
+    } catch {}
+    document.getElementById("visitor-counter").textContent = String(visits).padStart(6, "0");
+
+    function copyHandle() {
       navigator.clipboard?.writeText("@faerolegacy").catch(() => {});
       showNotice("Скопировано: @faerolegacy");
-    });
+    }
+    document.getElementById("copyMainBtn").addEventListener("click", copyHandle);
+    document.getElementById("start-copy-btn").addEventListener("click", copyHandle);
 
-    const startPop = document.getElementById("start-popover");
-    document.getElementById("start-btn").addEventListener("click", () => startPop.classList.toggle("open"));
-    document.getElementById("copy-clone-btn").addEventListener("click", () => {
-      const v = document.getElementById("clone-input").value.trim() || "(укажи ссылку)";
-      navigator.clipboard?.writeText(`Репорт о клоне @faerolegacy: ${v}`).catch(() => {});
-      showNotice("Репорт скопирован");
+    startBtn.addEventListener("click", (e) => { e.stopPropagation(); startPop.classList.toggle("open"); });
+    document.addEventListener("click", (e) => {
+      if (startPop.classList.contains("open") && !startPop.contains(e.target) && !startBtn.contains(e.target)) {
+        startPop.classList.remove("open");
+      }
+    });
+    document.querySelectorAll("[data-start-tab]").forEach((a) => {
+      a.addEventListener("click", (e) => { e.preventDefault(); openTab(a.dataset.startTab); startPop.classList.remove("open"); });
     });
 
     document.querySelectorAll("[data-badge]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        btn.classList.toggle("active");
         const k = btn.dataset.badge;
-        if (k === "crt") setCRT(!document.body.classList.contains("crt-on"));
-        if (k === "xp") { setTheme("xp"); playSynthChime(); }
+        if (k === "crt") { setCRT(!document.body.classList.contains("crt-on")); return; }
+        if (k === "xp") { setTheme("xp"); startLoop("xp"); }
         if (k === "2007") setTheme("oldweb");
         if (k === "aero") setTheme("win7");
-        showNotice(`Бейдж: ${btn.textContent.replace(/\s+/g, " ")}`);
+        showNotice(`Тема: ${btn.textContent.replace(/\s+/g, " ")}`);
       });
     });
 
-    // Локальный чат помощи
-    const CHAT_KEY = "faerolegacy_help_chat_v1";
-    const shoutList = document.getElementById("shout-list");
-    function renderChat() {
-      let rows = [];
-      try { rows = JSON.parse(localStorage.getItem(CHAT_KEY) || "[]"); } catch {}
-      shoutList.innerHTML = rows.length
-        ? rows.map((r) => `<div class="shout-item"><strong>${r.n}:</strong> ${r.m}</div>`).join("")
-        : `<div class="shout-item" style="opacity:0.7;">Пока пусто — опиши задачу или совет по железу.</div>`;
-    }
-    document.getElementById("shout-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const n = document.getElementById("shout-name").value.trim() || "user";
-      const m = document.getElementById("shout-msg").value.trim();
-      if (!m) return;
-      let rows = [];
-      try { rows = JSON.parse(localStorage.getItem(CHAT_KEY) || "[]"); } catch {}
-      rows.unshift({ n, m });
-      try { localStorage.setItem(CHAT_KEY, JSON.stringify(rows.slice(0, 30))); } catch {}
-      document.getElementById("shout-msg").value = "";
-      renderChat();
-    });
-    renderChat();
-
-    // Звук + опенинг XP
     const audioEl = document.getElementById("audio-el");
     const soundSelect = document.getElementById("sound-select");
+    const startSoundSelect = document.getElementById("start-sound-select");
     const eqBars = document.querySelectorAll("#eq-bars .eq-bar");
     const musicBtn = document.getElementById("musicBtn");
     const musicQuickBtn = document.getElementById("musicQuickBtn");
-    let ctx = null, timer = null, playing = false;
+    const startPlayBtn = document.getElementById("start-play-btn");
+    let ctx = null, eqTimer = null, loopTimer = null, playing = false, stepIdx = 0;
 
-    function playSynthChime() {
-      const AC = window.AudioContext || window.webkitAudioContext;
-      ctx = ctx || new AC();
-      const notes = [523.25, 783.99, 1046.5, 659.25];
-      notes.forEach((f, i) => {
-        const o = ctx.createOscillator(), g = ctx.createGain();
-        o.type = "triangle"; o.frequency.value = f;
-        const t = ctx.currentTime + i * 0.14;
-        g.gain.setValueAtTime(0.001, t);
-        g.gain.exponentialRampToValueAtTime(0.05, t + 0.04);
-        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.65);
-        o.connect(g); g.connect(ctx.destination);
-        o.start(t); o.stop(t + 0.7);
-      });
-    }
+    soundSelect.addEventListener("change", () => { startSoundSelect.value = soundSelect.value; stopMusic(); });
+    startSoundSelect.addEventListener("change", () => { soundSelect.value = startSoundSelect.value; stopMusic(); });
+
+    const LOOPS = {
+      aero: { type: "sine",     tempo: 520, notes: [261.63, 329.63, 392.00, 493.88, 392.00, 329.63] },
+      2007: { type: "triangle", tempo: 380, notes: [220.00, 261.63, 329.63, 392.00, 329.63, 293.66] },
+      xp:   { type: "sine",     tempo: 640, notes: [196.00, 293.66, 392.00, 440.00, 392.00, 293.66] }
+    };
 
     function setEq(on) {
-      clearInterval(timer);
+      clearInterval(eqTimer);
       if (!on) { eqBars.forEach((b) => (b.style.height = "16%")); return; }
-      timer = setInterval(() => eqBars.forEach((b) => (b.style.height = (18 + Math.random() * 82) + "%")), 130);
+      eqTimer = setInterval(() => eqBars.forEach((b) => (b.style.height = (18 + Math.random() * 82) + "%")), 140);
+    }
+
+    function syncPlayLabels(isPlaying) {
+      musicBtn.textContent = isPlaying ? "⏸ Пауза" : "▶ Включить";
+      musicQuickBtn.textContent = isPlaying ? "⏸ Музыка" : "▶ Музыка";
+      startPlayBtn.textContent = isPlaying ? "⏸ Остановить" : "▶ Включить";
+    }
+
+    function stopMusic() {
+      clearInterval(loopTimer); loopTimer = null;
+      audioEl.pause();
+      playing = false;
+      setEq(false);
+      syncPlayLabels(false);
+    }
+
+    function startLoop(mode) {
+      stopMusic();
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      ctx = ctx || new AC();
+      const cfg = LOOPS[mode] || LOOPS.aero;
+      stepIdx = 0;
+      playing = true;
+      setEq(true);
+      syncPlayLabels(true);
+
+      const tick = () => {
+        if (!playing) return;
+        const freq = cfg.notes[stepIdx % cfg.notes.length];
+        stepIdx++;
+        const now = ctx.currentTime;
+        const o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = cfg.type;
+        o.frequency.setValueAtTime(freq, now);
+        g.gain.setValueAtTime(0.0008, now);
+        g.gain.exponentialRampToValueAtTime(0.032, now + 0.14);
+        g.gain.exponentialRampToValueAtTime(0.0008, now + (cfg.tempo / 1000) * 1.15);
+        o.connect(g); g.connect(ctx.destination);
+        o.start(now); o.stop(now + (cfg.tempo / 1000) * 1.2);
+      };
+      tick();
+      loopTimer = setInterval(tick, cfg.tempo);
     }
 
     async function toggleMusic() {
+      if (playing) { stopMusic(); return; }
       const val = soundSelect.value;
-      if (playing) {
-        audioEl.pause(); playing = false; setEq(false);
-        musicBtn.textContent = "▶ Запустить"; musicQuickBtn.textContent = "▶ Звук";
-        return;
-      }
-      if (val.startsWith("synth:")) {
-        playSynthChime();
-        playing = true; setEq(true);
-        musicBtn.textContent = "⏸ Стоп"; musicQuickBtn.textContent = "⏸ Звук";
-        setTimeout(() => { if (playing) { playing = false; setEq(false); musicBtn.textContent = "▶ Запустить"; musicQuickBtn.textContent = "▶ Звук"; } }, 1600);
+      if (val.startsWith("loop:")) {
+        startLoop(val.split(":")[1]);
         return;
       }
       audioEl.src = val;
       try {
         await audioEl.play();
-        playing = true; setEq(true);
-        musicBtn.textContent = "⏸ Пауза"; musicQuickBtn.textContent = "⏸ Звук";
+        playing = true; setEq(true); syncPlayLabels(true);
       } catch {
-        playSynthChime();
-        showNotice("MP3 не найден — сыграл синт-фолбэк");
+        startLoop("aero");
       }
     }
     musicBtn.addEventListener("click", toggleMusic);
     musicQuickBtn.addEventListener("click", toggleMusic);
-    audioEl.addEventListener("ended", () => { playing = false; setEq(false); musicBtn.textContent = "▶ Запустить"; });
+    startPlayBtn.addEventListener("click", toggleMusic);
 
     const clock = () => {
       const d = new Date();
